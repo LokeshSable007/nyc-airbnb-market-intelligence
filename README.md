@@ -381,7 +381,7 @@ nyc-airbnb-intelligence/
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/[your-username]/nyc-airbnb-intelligence.git
+git clone https://github.com/lokeshsable007/nyc-airbnb-intelligence.git
 cd nyc-airbnb-intelligence
 
 # 2. Install dependencies
